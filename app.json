@@ -1,3 +1,4 @@
+
 {
   "expo": {
     "name": "ULTRON",
@@ -6,6 +7,15 @@
     "orientation": "portrait",
     "userInterfaceStyle": "dark",
     "newArchEnabled": true,
+    "plugins": [
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "ULTRON-কে কথা শোনার জন্য মাইক্রোফোন ব্যবহার করতে দিন।",
+          "speechRecognitionPermission": "ULTRON আপনার কথাকে লেখায় রূপান্তর করবে।"
+        }
+      ]
+    ],
     "android": {
       "package": "com.ultron.assistant",
       "versionCode": 1,
